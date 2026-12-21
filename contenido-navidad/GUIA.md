@@ -14,7 +14,7 @@ Tipografías (Google Fonts, gratis y también disponibles en Canva): **Anton** p
 
 ---
 
-## Carrusel A · "Las matemáticas de Papá Noel" (5 slides) ⭐ el más fuerte
+## Carrusel A · "Las matemáticas de Papá Noel" (6 slides) ⭐ el más fuerte
 
 | # | Texto | Foto |
 |---|---|---|
@@ -22,12 +22,13 @@ Tipografías (Google Fonts, gratis y también disponibles en Canva): **Anton** p
 | A2 | PERO SEGÚN MIS CÁLCULOS… | Foto 1 (la misma) |
 | A3 | Calculadora: "TE PORTASTE BIEN. TE TOCA PIJAMA NUEVO" | ya está lista, no lleva foto |
 | A4 | POR SI NECESITÁS PISTAS | Foto 2 |
-| A5 | Todavía estás a tiempo + beneficios + CTA | ya está lista |
+| A5 | ACÁ VAN LAS PISTAS 👀: los 5 pijamas numerados | ya está lista |
+| A6 | Todavía estás a tiempo + beneficios + CTA | ya está lista |
 
 **Caption:**
 > No es presión, son matemáticas 🧮🎅
 > Te portaste bien todo el año, así que el regalo ya está calculado: un pijama nuevo 😌
-> Todo en stock y listo para regalar 🎁 Escribinos por WhatsApp y te ayudamos a elegir el talle 💌
+> Todo en stock y listo para regalar 🎁 ¿Cuál es tu pista favorita? Comentá el número 👇 y te pasamos precio y talles por DM 💌
 > #navidad #regalosdenavidad #pijamas #pijamasmujer #filomena
 
 ## Carrusel B · "Estoy a esto 🤏" (2 slides)
