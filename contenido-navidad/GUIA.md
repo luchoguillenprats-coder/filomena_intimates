@@ -22,12 +22,12 @@ Tipografías (Google Fonts, gratis y también disponibles en Canva): **Anton** p
 | A2 | PERO SEGÚN MIS CÁLCULOS… | Foto 1 (la misma) |
 | A3 | Calculadora: "TE PORTASTE BIEN. TE TOCA PIJAMA NUEVO" | ya está lista, no lleva foto |
 | A4 | POR SI NECESITÁS PISTAS | Foto 2 |
-| A5 | Elegilo hoy, abrilo el 24 + beneficios + CTA | ya está lista |
+| A5 | Todavía estás a tiempo + beneficios + CTA | ya está lista |
 
 **Caption:**
 > No es presión, son matemáticas 🧮🎅
 > Te portaste bien todo el año, así que el regalo ya está calculado: un pijama nuevo 😌
-> Envolvemos para regalo 🎁 y enviamos a todo el país. Escribinos y te ayudamos a elegir el talle 💌
+> Todo en stock y listo para regalar 🎁 Escribinos por WhatsApp y te ayudamos a elegir el talle 💌
 > #navidad #regalosdenavidad #pijamas #pijamasmujer #filomena
 
 ## Carrusel B · "Estoy a esto 🤏" (2 slides)
@@ -45,7 +45,7 @@ Las fotos las podés sacar vos con tus productos (ver abajo cómo).
 
 **Caption:**
 > Este año, que nadie se lleve tus regalos 🎁❤️
-> Pijamas para toda la familia, envíos a todo el país y atención por WhatsApp.
+> Todo en stock, listo para regalar y con atención por WhatsApp.
 > ¿Ya tenés el tuyo?
 
 ## Carrusel D · Meme "Ahorrar vs Pijama nuevo" (1 slide o 2)
@@ -83,12 +83,11 @@ Pedí siempre **fondo liso color crema #F7F1EA** y formato **vertical 4:5**, as�
 4. En Canva usá **"Quitar fondo"** y apoyá el producto sobre el fondo blanco de la plantilla. Agregale una sombra suave debajo, así parece que flota.
 5. La cinta roja que ya está dibujada en la plantilla tiene que coincidir con la de la foto. Si no coincide, borrala.
 
-## Calendario sugerido
+## Calendario (semana de Navidad)
 
 | Fecha | Publicación |
 |---|---|
-| Lun 14/12 | Carrusel A (matemáticas) |
-| Mié 16/12 | Carrusel B (estoy a esto) |
-| Vie 18/12 | Carrusel C (productos atados) |
-| Dom 20/12 | Meme D |
-| Lun 21/12 | Historia: "Último día para recibir antes del 24" *(confirmá los plazos de tu envío)* |
+| Lun 21/12 | Carrusel A (matemáticas) |
+| Mar 22/12 | Carrusel C (pijamas atados) + meme D en historias |
+| Mié 23/12 | Carrusel B (estoy a esto) |
+| Jue 24/12 | Historia: "Último día, todo en stock" |
