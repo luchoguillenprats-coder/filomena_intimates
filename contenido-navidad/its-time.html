@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@1,500&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:6480px;height:1350px}
+#wide{position:relative;width:6480px;height:1350px;background:#fff;overflow:hidden;font-family:Poppins,sans-serif}
+#txt{position:absolute;top:40px;left:70px;font-family:Anton,sans-serif;font-size:340px;line-height:1;color:#8E1B2E;white-space:nowrap;letter-spacing:6px}
+.ph{position:absolute;top:400px;width:1080px;height:950px;background-size:1080px auto;background-position:center 59%;background-repeat:no-repeat}
+.end{position:absolute;left:5400px;width:1080px;top:520px;text-align:center}
+.end .a{font-family:'Playfair Display',serif;font-style:italic;font-size:78px;color:#2A1A1F;line-height:1.2}
+.end .b{margin-top:50px;font-size:40px;color:#2A1A1F;line-height:1.8}
+.end .pill{display:inline-block;margin-top:50px;background:#8E1B2E;color:#fff;border-radius:60px;padding:22px 50px;font-size:36px;font-weight:600}
+.end img{width:190px;margin-top:50px}
+.swipe{position:absolute;left:850px;top:1290px;font-size:30px;color:#8E1B2E;letter-spacing:3px}
+</style></head><body><div id="wide">
+<div id="txt">IT'S TIME</div>
+<div class="ph" style="left:0px;background-image:url(fotos/pijama-leopardo.jpg)"></div>
+<div class="ph" style="left:1080px;background-image:url(fotos/pijama-verde.jpg)"></div>
+<div class="ph" style="left:2160px;background-image:url(fotos/pijama-floral.jpg)"></div>
+<div class="ph" style="left:3240px;background-image:url(fotos/pijama-lunares.jpg)"></div>
+<div class="ph" style="left:4320px;background-image:url(fotos/pijama-salchichas.jpg)"></div>
+<div class="swipe">deslizá →</div>
+<div class="end"><div class="a">de elegir tu<br>pijama de Navidad 🎄</div>
+<div class="b">✅ Todo en stock<br>💬 Pedilo por WhatsApp</div>
+<img src="fotos/logo-filomena.png"><div style="font-size:32px;color:#8E1B2E;margin-top:10px">@filomena_intimates</div></div>
+</div>
+<script>
+document.fonts.ready.then(()=>{const t=document.getElementById('txt');const target=6480-70-120;let n=1;
+ while(true){t.textContent="IT'S T"+"I".repeat(n+1)+"ME";if(t.offsetWidth>target){t.textContent="IT'S T"+"I".repeat(n)+"ME";break;}n++;}
+ t.style.letterSpacing=(6+(target-t.offsetWidth)/t.textContent.length)+'px';document.body.dataset.ready=1;});
+</script></body></html>
